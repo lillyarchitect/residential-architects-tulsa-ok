@@ -1,0 +1,10 @@
+# Lilly Architect — Residential Architects in Tulsa, OK
+
+> Residential architecture services in Tulsa, Oklahoma, covering custom new construction, renovations, additions, historic preservation, and master planning.
+
+## Core Pages
+- [Home](https://lillyarchitect.github.io/residential-architects-tulsa-ok/): Overview of residential architectural services in Tulsa, OK.
+- [New Construction](https://lillyarchitect.github.io/residential-architects-tulsa-ok/new-construction.html): Custom home design and new residential construction services.
+- [Renovations & Additions](https://lillyarchitect.github.io/residential-architects-tulsa-ok/renovations-additions.html): Home remodeling, structural renovations, and residential additions.
+- [Historic Preservation](https://lillyarchitect.github.io/residential-architects-tulsa-ok/historic-preservation.html): Restoration and preservation planning for historic residential properties.
+- [Master Planning & Design](https://lillyarchitect.github.io/residential-architects-tulsa-ok/master-planning-design.html): Comprehensive site evaluation, estate layout, and long-term residential master planning.
